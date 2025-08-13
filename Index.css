@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #FFF5E4; /* Soft peach background */
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Container */
+.container {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    width: 40vh;
+    box-shadow: 0 8px 20px rgba(255, 145, 77, 0.2); /* Warm glow */
+}
+
+h2 {
+    color: #5A3E2B; /* Rich warm brown */
+}
+
+form {
+    margin: 2rem 0rem 1rem;
+}
+
+form select,
+button,
+input {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+
+form input {
+    border: 1px solid #E6D0C3; /* Soft warm border */
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+    background-color: #FFFDF9;
+}
+
+form input:focus {
+    border-color: #FF914D;
+    box-shadow: 0 0 6px rgba(255, 145, 77, 0.4);
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.select-container img {
+    max-width: 1.75rem;
+}
+
+.select-container {
+    display: flex;
+    width: 6rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+    border: 1px solid #E6D0C3; /* warm tone border */
+    background-color: #FFFDF9;
+}
+
+/* Swap Arrow Styling */
+.exchange-icon {
+    font-size: 1.8rem;
+    margin-top: 1.2rem;
+    color: #FF914D;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.exchange-icon.rotate {
+    transform: rotate(180deg);
+}
+
+.msg {
+    margin: 2rem 0 2rem 0;
+    color: #6B4F3D; /* warm cocoa brown */
+    font-weight: 500;
+}
+
+form button {
+    height: 3rem;
+    background-color: #FF914D;
+    color: white;
+    font-size: 1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+    background-color: #E67635; /* darker warm orange */
+    transform: translateY(-2px);
+}
